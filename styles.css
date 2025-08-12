@@ -4,7 +4,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+/*   height: 100vh; */
 }
 
 .calculator {
@@ -80,4 +80,5 @@ button:nth-child(12):hover {
   font-size: 14px;
   text-align: center;
   align-items: center;
+
 }
